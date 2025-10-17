@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>11 - For In Loop</title>
+</head>
+<body>
+    <h1>Ejercicio 11: For-In Loop</h1>
+    <button onclick="mostrar()">Mostrar Propiedades</button>
+    <button onclick="location.href='index.html'">Volver</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function mostrar() {
+            let navegador = navigator;
+            let texto = "Propiedades del objeto Navigator:<br>";
+            for (let propiedad in navegador) {
+                texto += propiedad + "<br>";
+            }
+            document.getElementById("resultado").innerHTML = texto;
+        }
+    </script>
+</body>
+</html>

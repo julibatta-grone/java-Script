@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>5 - Variables</title>
+</head>
+<body>
+    <h1>Ejercicio 5: Variables</h1>
+    <p>Mostrar variables y sus valores</p>
+    <button onclick="mostrar()">Mostrar valores</button>
+    <button onclick="location.href='index.html'">Volver al índice</button>
+
+    <script>
+        function mostrar() {
+            var nombre = "Julián";
+            var dinero = 2000.50;
+            document.write("<h2>Nombre: " + nombre + "</h2>");
+            document.write("<h2>Dinero: $" + dinero + "</h2>");
+            document.write("<button onclick=\"location.href='variables.html'\">Volver</button>");
+        }
+    </script>
+</body>
+</html>

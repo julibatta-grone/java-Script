@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>9 - While Loop</title>
+</head>
+<body>
+    <h1>Ejercicio 9: While Loop</h1>
+    <button onclick="ejecutar()">Ejecutar bucle</button>
+    <button onclick="location.href='index.html'">Volver al índice</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function ejecutar() {
+            let contador = 0;
+            let texto = "Iniciando bucle...<br>";
+            while (contador < 10) {
+                texto += "Contador: " + contador + "<br>";
+                contador++;
+            }
+            texto += "¡Bucle terminado!";
+            document.getElementById("resultado").innerHTML = texto;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>12 - Loop Control</title>
+</head>
+<body>
+    <h1>Ejercicio 12: Control de Bucles (break / continue)</h1>
+    <button onclick="ejecutar()">Ejecutar</button>
+    <button onclick="location.href='index.html'">Volver</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function ejecutar() {
+            let texto = "Inicio del bucle:<br>";
+            for (let i = 1; i <= 10; i++) {
+                if (i === 5) {
+                    texto += "→ Salto número 5 (continue)<br>";
+                    continue;
+                }
+                if (i === 8) {
+                    texto += "→ Salida del bucle en 8 (break)<br>";
+                    break;
+                }
+                texto += "i = " + i + "<br>";
+            }
+            texto += "Fin del bucle";
+            document.getElementById("resultado").innerHTML = texto;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>13 - Funciones</title>
+</head>
+<body>
+    <h1>Ejercicio 13: Funciones</h1>
+    <p>Presioná el botón para ejecutar las funciones de ejemplo.</p>
+    <button onclick="mostrar()">Ejecutar</button>
+    <button onclick="location.href='index.html'">Volver</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function suma(a, b) {
+            return a + b;
+        }
+
+        function mostrar() {
+            function mensaje(nombre) {
+                return "Hola " + nombre + "!";
+            }
+
+            let resultado = "";
+            resultado += mensaje("Julián") + "<br>";
+            resultado += "Suma de 5 + 7 = " + suma(5, 7) + "<br>";
+
+            // Función anidada
+            function externa() {
+                function interna() {
+                    return "Soy una función dentro de otra función.";
+                }
+                return interna();
+            }
+
+            resultado += externa();
+            document.getElementById("resultado").innerHTML = resultado;
+        }
+    </script>
+</body>
+</html>

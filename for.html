@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>10 - For Loop</title>
+</head>
+<body>
+    <h1>Ejercicio 10: For Loop</h1>
+    <button onclick="mostrar()">Ejecutar</button>
+    <button onclick="location.href='index.html'">Volver</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function mostrar() {
+            let texto = "Inicio del bucle for:<br>";
+            for (let i = 0; i < 10; i++) {
+                texto += "i = " + i + "<br>";
+            }
+            texto += "¡Fin del bucle!";
+            document.getElementById("resultado").innerHTML = texto;
+        }
+    </script>
+</body>
+</html>

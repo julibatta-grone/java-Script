@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>8 - Switch Case</title>
+</head>
+<body>
+    <h1>Ejercicio 8: Switch-Case</h1>
+    <button onclick="verNota()">Evaluar nota</button>
+    <button onclick="location.href='index.html'">Volver</button>
+
+    <script>
+        function verNota() {
+            var nota = prompt("Ingrese una letra (A-F):");
+            switch (nota) {
+                case 'A': alert("Excelente"); break;
+                case 'B': alert("Muy bien"); break;
+                case 'C': alert("Bien"); break;
+                case 'D': alert("Regular"); break;
+                case 'F': alert("Reprobado"); break;
+                default: alert("Nota inválida");
+            }
+        }
+    </script>
+</body>
+</html>
